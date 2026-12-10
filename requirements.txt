@@ -1,0 +1,8 @@
+torch
+open_clip_torch
+faiss-cpu
+gradio>=6,<7
+pillow
+numpy
+tqdm
+huggingface_hub

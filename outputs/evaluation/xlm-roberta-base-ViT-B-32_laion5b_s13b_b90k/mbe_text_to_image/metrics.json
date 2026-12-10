@@ -1,0 +1,18 @@
+{
+  "model_name": "xlm-roberta-base-ViT-B-32",
+  "pretrained_name": "laion5b_s13b_b90k",
+  "query_count": 889,
+  "gallery_count": 981,
+  "positive_rule": "当前准备样本中记录关联的候选图片ID",
+  "top1_miss_count": 430,
+  "metrics": {
+    "Recall@1": 0.4846269216347957,
+    "Hit@1": 0.5163104611923509,
+    "Recall@5": 0.7739032620922385,
+    "Hit@5": 0.7930258717660292,
+    "Recall@10": 0.8417697787776528,
+    "Hit@10": 0.8560179977502812,
+    "MRR": 0.6408630658594237,
+    "NDCG@10": 0.6810546593034338
+  }
+}

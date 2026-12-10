@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+/data/
+/indexes/
+/outputs/embeddings/
+*.zip
+*.tar
