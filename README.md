@@ -1,5 +1,9 @@
 # 多模态电商商品检索系统
 
+## 在线体验
+
+[打开商品检索演示](https://huggingface.co/spaces/SilasLi/multimodal-ecommerce-retrieval)
+
 想找一条黑色运动裤，可以直接打字搜，也可以传一张照片找相似款。文字和照片可以一起用，默认文字权重是0.7，可以拖动滑块调整。
 
 每次搜索都会查ABO和MBE两个商品库，把结果合在一起排序。页面会显示商品图片、描述，以及它来自哪个库。底层用OpenCLIP提取特征、用FAISS搜索，界面用Gradio搭建。
